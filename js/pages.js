@@ -11,32 +11,9 @@ welkom: ()=>`
        style="height:340px;object-fit:cover;object-position:center 30%;cursor:zoom-in;" 
        alt="Interieur Goede Bijstand"
        onclick="openFoto()">
+
        
 
-<div style="background:var(--parchment);border:1px solid var(--border);border-left:5px solid var(--gold);border-radius:var(--r);padding:1.4rem 1.6rem;margin:1.4rem auto 1.8rem;max-width:820px;">
-    <h2 class="section-title" style="font-size:1.3rem;margin-bottom:1.2rem;">📰 ${t('welkom_kijker_title')}</h2>
-
-    <div class="exh-card" style="background:white;border-radius:var(--r);box-shadow:var(--shadow);padding:1.2rem;display:flex;flex-direction:column;gap:0.8rem;">
-      <img src="exhibition_2026.jpg" alt="Art Exhibition – Sue Ball – Consider the Birds" style="width:100%;max-width:220px;height:auto;border-radius:var(--r);cursor:zoom-in;border:1px solid var(--border);" onclick="openExhibition()">
-      <p style="font-size:0.85rem;color:var(--stone);line-height:1.6;">
-        <strong>Art Exhibition – Sue Ball – Consider the Birds</strong><br>
-        17 oktober – 28 november 2026<br>
-        OLV van Goede Bijstandskerk, Kolenmarkt 91, 1000 Brussel<br>
-        <a href="mailto:info@316.be" style="color:var(--gold-dk);">info@316.be</a>
-      </p>
-    </div>
-</div>
-
-<div style="background:var(--parchment);border:1px solid var(--border);border-left:5px solid var(--gold);border-radius:var(--r);padding:1.4rem 1.6rem;margin:1.4rem auto 1.8rem;max-width:820px;">
-  <h2 class="section-title" style="font-size:1.3rem;margin-bottom:1.2rem;">🕯 ${t('welkom_rouw_title')}</h2>
-  <div style="display:block;">
-    <div style="background:#fff;border-radius:var(--r);box-shadow:var(--shadow);padding:1.2rem;text-align:center;">
-      <a href="Rouwbericht_Vanhemelryck.png" target="_blank" rel="noopener">
-        <img src="Rouwbericht_Vanhemelryck.png" alt="Rouwbericht Christiaan Vanhemelryck" style="width:100%;height:auto;border-radius:6px;">
-      </a>
-    </div>
-  </div>
-</div>
 
   <div class="card-grid">
     <div class="card" onclick="go('agenda')">
@@ -158,6 +135,13 @@ samenwerking: ()=>`
   id="btn-bijstandnight">
   🌙 Bijstand by Night
 </button>
+<button onclick="toggleTab('rouwberichten')"
+  style="font-family:var(--font-ui);font-size:0.72rem;font-weight:600;letter-spacing:0.08em;
+         padding:0.35rem 0.9rem;border-radius:var(--r);cursor:pointer;transition:all var(--t);
+         background:var(--cream);border:1px solid var(--border);color:var(--stone-mid);"
+  id="btn-rouwberichten">
+  🕯 ${t('p_rouwberichten')}
+</button>
 <a href="https://www.paulusgemeenschappen.be/nl/vieringen-sacramenten#ziekenzalving" target="_blank"
   style="font-family:var(--font-ui);font-size:0.72rem;font-weight:600;letter-spacing:0.08em;
          padding:0.35rem 0.9rem;border-radius:var(--r);cursor:pointer;transition:all var(--t);
@@ -181,7 +165,14 @@ samenwerking: ()=>`
       ${t('p_parochieploeg_desc')}
     </div>
     <div id="tab-bijstandnight" style="display:none;margin-top:0.8rem;padding:0.9rem 1.1rem;background:var(--parchment);border-radius:var(--r);border:1px solid var(--border);font-size:0.9rem;color:var(--stone);">
-      Elke vrijdagavond van mei t.e.m. augustus, tussen 18 en 22 uur, staat de kerk voor iedereen open.
+      Elke vrijdagavond van mei t.e.m. augustus, en in december, tussen 18 en 22 uur, staat de kerk voor iedereen open.
+    </div>
+        <div id="tab-rouwberichten" style="display:none;margin-top:0.8rem;padding:0.9rem 1.1rem;background:var(--parchment);border-radius:var(--r);border:1px solid var(--border);font-size:0.9rem;color:var(--stone);">
+      <div style="background:#fff;border-radius:var(--r);box-shadow:var(--shadow);padding:1.2rem;text-align:center;max-width:520px;">
+        <a href="Rouwbericht_Vanhemelryck.png" target="_blank" rel="noopener">
+          <img src="Rouwbericht_Vanhemelryck.png" alt="Rouwbericht Christiaan Vanhemelryck" style="width:100%;height:auto;border-radius:6px;">
+        </a>
+      </div>
     </div>
   </div>
   
@@ -236,6 +227,16 @@ grond: ()=>`
 voorbij: ()=>`
 <section class="section">
   <h2 class="section-title">${t('voorbij_title')}</h2>
+  
+    <p class="subsection">${t('voorbij_expo_title')}</p>
+
+  <div class="past-item">
+    <span>Art Exhibition – Sue Ball – Consider the Birds</span>
+    <span class="past-date">17 okt – 28 nov 2026</span>
+  </div>
+  <img src="exhibition_2026.jpg" alt="Art Exhibition – Sue Ball – Consider the Birds" style="width:100%;max-width:220px;height:auto;object-fit:contain;background:white;border-radius:var(--r);border:2px solid var(--border);box-shadow:var(--shadow);margin-bottom:1rem;cursor:zoom-in;" onclick="openExhibition()">
+
+  <div class="ornament">✦ ✦ ✦</div>
 
   <p class="subsection">${t('voorbij_muziek_title')}</p>
   <p style="font-style:italic;color:var(--muted);margin-bottom:0.8rem;font-size:0.92rem;">${t('voorbij_muziek_intro')}</p>
@@ -278,7 +279,6 @@ voorbij: ()=>`
     <span class="past-date">2022</span>
   </div>
   <p class="photo-caption" style="text-align:left;">Vlaanderen Feest 2022 — Brussels Operettetheater · Bruzz</p>
-  </div>
 
   <div class="ornament">✦ ✦ ✦</div>
 
