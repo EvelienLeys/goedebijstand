@@ -257,6 +257,9 @@ function sluitArtea() { _sluitOverlay('artea-overlay'); }
 function openExhibition()  { _makeOverlay('exhibition-overlay', 'exhibition_2026.jpg', 'sluitExhibition'); }
 function sluitExhibition() { _sluitOverlay('exhibition-overlay'); }
 
+function openKerststal()  { _makeOverlay('kerststal-overlay', 'kerststal.jpg', 'sluitKerststal'); }
+function sluitKerststal() { _sluitOverlay('kerststal-overlay'); }
+
 /* ─── GROND TAAL SYNC ─── */
 function syncGrondLang(iframe) {
   try {
@@ -294,7 +297,9 @@ Object.assign(window, {
   openArtea,
   sluitArtea,
   openExhibition,
-  sluitExhibition
+  sluitExhibition,
+  openKerststal,
+  sluitKerststal,
 });
 
 /* ─── HELPENDE HANDEN FORMULIER ─── */
