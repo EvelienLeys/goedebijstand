@@ -12,11 +12,11 @@ welkom: ()=>`
        alt="Interieur Goede Bijstand"
        onclick="openFoto()">
 
-       <div style="background:var(--parchment);border:1px solid var(--border);border-left:5px solid var(--gold);border-radius:var(--r);padding:1.4rem 1.6rem;margin:1.4rem auto 1.8rem;max-width:820px;">
+       <div style="background:var(--parchment);border:1px solid var(--border);border-left:5px solid var(--gold);border-radius:var(--r);padding:1.4rem 1.6rem;margin:1.4rem auto 1.8rem;max-width:960px;">
   <h2 class="section-title" style="font-size:1.3rem;margin-bottom:1.2rem;">🎄 ${t('welkom_kerststal_title')}</h2>
   <div style="background:white;border-radius:var(--r);box-shadow:var(--shadow);padding:1.2rem;display:flex;flex-wrap:wrap;gap:1.2rem;align-items:flex-start;">
-    <img src="kerststal.jpg" alt="Les Étoffes de la Nativité – kerststal in de kerk" style="flex:0 0 260px;width:260px;max-width:100%;height:auto;border-radius:var(--r);cursor:zoom-in;border:1px solid var(--border);" onclick="openKerststal()">
-    <div style="flex:1 1 260px;min-width:240px;font-size:0.9rem;color:var(--stone);line-height:1.6;">
+    <img src="kerststal.jpg" alt="Les Étoffes de la Nativité – kerststal in de kerk" style="flex:0 0 420px;width:420px;max-width:100%;height:auto;border-radius:var(--r);cursor:zoom-in;border:1px solid var(--border);" onclick="openKerststal()">
+    <div style="flex:1 1 280px;min-width:240px;font-size:0.9rem;color:var(--stone);line-height:1.6;">
       <strong>${t('kerststal_naam')}</strong><br>
       <em>${t('kerststal_sub')}</em>
       <details style="margin-top:0.8rem;">
