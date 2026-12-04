@@ -22,6 +22,13 @@ nl: {
   welkom_card_contact:"Adres, openingsuren en hoe ons bereiken.",
   welkom_kijker_title: "In de kijker",
   welkom_rouw_title: "Rouwbericht",
+
+  welkom_kerststal_title: "Kerststal",
+  kerststal_naam: "Het weefsel van de Kerstgeboorte (Les Étoffes de la Nativité)",
+  kerststal_sub: "in de kerk van OLV van Goede Bijstand",
+  kerststal_meer: "Lees meer",
+  kerststal_tekst: "<p>‘Er was geen plaats voor hen in de herberg.’ Dit vers uit het Lucasevangelie is onlosmakelijk verbonden met Kerstmis. In Brussel werd deze zin herschreven en geactualiseerd. Voor de kerststal van kunstenares Victoria-Maria Geyer was niet langer plaats op de Grote Markt. Haar gezichtloze figuren zorgden voor (te) veel commotie. Nochtans droegen ze een belangrijke boodschap uit: God laat zich herkennen in iedere mens. In iedere voorbijganger. In omstanders en medestanders. In jou. Maar ook in de voddenventen en -vrouwen van deze stad en deze wereld. De evangelische boodschap ís controversieel.</p><p>De kerk van Onze Lieve Vrouw van Goede Bijstand ligt op de pelgrimsroute naar Santiago de Compostela. Gastvrijheid kent hier een lange geschiedenis. Dat ‘Les Étoffes de la Nativité’ in deze kerk onderdak mogen vinden, ligt in de lijn van diezelfde traditie.</p><p>‘Voor mensen die naamloos, kwetsbaar en weerloos door het leven gaan…’ Het lied van H. Jongerius weerklinkt regelmatig in deze kerk. De kerstfiguren van Victoria-Maria Geyer neuriën mee. Solidariteit met de minsten kenmerkt de gemeenschap van Onze-Lieve-Vrouw van Goede Bijstand. Ook mensen zonder gezicht zijn wezenlijk.</p><p>In deze kerststal vind je geen engelen. Engelen laten zich niet snel opsluiten. Je ontmoet ze onderweg, daar waar hemel en aarde elkaar heel even raken. Ze geven vleugels aan mensen. Neem gerust een pluimpje mee. Voor een engel van een mens op jouw pad. Draag de kerstboodschap uit; warm en vederlicht.</p><p><strong>Zalig Kerstfeest!</strong></p>",
+  
   welkom_events_title: "Evenementen",
   
   nav_agenda:"Agenda",
@@ -206,6 +213,14 @@ fr: {
   welkom_card_contact:"Adresse, heures d'ouverture et comment nous contacter.",
   welkom_kijker_title: "À la une",
   welkom_rouw_title: "Avis de décès",
+
+  welkom_kerststal_title: "La crèche",
+  kerststal_naam: "Les Étoffes de la Nativité",
+  kerststal_sub: "dans l’église Notre-Dame du Bon Secours",
+  kerststal_meer: "En savoir plus",
+  kerststal_tekst: "<p>« Il n’y avait pas de place pour eux à l’auberge. » Ce verset de l’Évangile selon saint Luc est indissociable de Noël. À Bruxelles, cette phrase a été réécrite et remise au goût du jour. Il n’y avait plus de place sur la Grand-Place pour la crèche de l’artiste Victoria-Maria Geyer. Ses personnages sans visage avaient suscité (trop) de remous l’année dernière. Pourtant, ils diffusaient un message important : Dieu se révèle en chaque être humain. Dans chaque passant. Dans les spectateurs et les sympathisants. En vous. Mais aussi chez les hommes et les femmes en haillons de cette ville et de ce monde. Le message de l’Évangile est controversé.</p><p>L’église Notre-Dame-du-Bon-Secours se trouve sur le chemin de pèlerinage de Saint-Jacques-de-Compostelle. L’hospitalité y a une longue histoire. Le fait que « Les Étoffes de la Nativité » aient trouvé refuge dans cette église s’inscrit pleinement dans cette même tradition.</p><p>L’hymne de H. Jongerius, « Pour ceux qui traversent la vie sans nom, vulnérables et sans défense… », est régulièrement chanté dans cette église. Les figurines de la crèche de Victoria-Maria Geyer fredonnent en chœur. La communauté de Notre-Dame-du-Bon-Secours se caractérise par sa solidarité avec les plus démunis d’entre nous. Même ceux qui n’ont pas de visage sont bien réels et importants.</p><p>Vous ne trouverez aucun ange dans cette crèche. Les anges ne se laissent pas facilement enfermer. On les rencontre en chemin, là où le ciel et la terre se touchent brièvement. Ils nous donnent des ailes. N’hésitez pas à emporter une petite plume avec vous. Pour une personne angélique que vous croiserez sur votre chemin. Diffusez le message de Noël : chaleureux et léger comme une plume.</p><p><strong>Joyeux Noël !</strong></p>",
+
+
   welkom_events_title: "Événements",
   
   nav_agenda:"Agenda",
@@ -358,6 +373,13 @@ en: {
   welkom_card_steunen:"Help us preserve this unique heritage.",
   welkom_card_contact:"Address, opening hours and how to reach us.",
   welkom_kijker_title: "In the spotlight",
+
+   welkom_kerststal_title: "Nativity scene",
+  kerststal_naam: "Fabrics of the Nativity (Les Étoffes de la Nativité)",
+  kerststal_sub: "in the church of Our Lady of Good Help",
+  kerststal_meer: "Read more",
+  kerststal_tekst: "<p>‘There was no room for them in the inn.’ This verse from the Gospel of Luke is inextricably linked with Christmas. In Brussels, this phrase was rewritten and brought up to date. There was no longer any room on the Grand Place for artist Victoria-Maria Geyer’s nativity scene. Her faceless figures caused (too) much of a stir last year. Yet they conveyed an important message: God reveals himself in every human being. In every passer-by. In bystanders and supporters. In you. But also in the ragged men and women of this city and this world. The Gospel message is controversial.</p><p>The Church of Our Lady of Good Help lies on the pilgrimage route to Santiago de Compostela. Hospitality has a long history here. The fact that ‘Les Étoffes de la Nativité’ has been given shelter in this church is very much in keeping with that same tradition.</p><p>H. Jongerius’s hymn, ‘For people who go through life nameless, vulnerable and defenceless…’, is regularly sung in this church. Victoria-Maria Geyer’s nativity figures hum along. The community of Our Lady of Good Help is characterised by solidarity with the least among us. Also the faceless are real and significant.</p><p>You won’t find any angels in this nativity scene. Angels don’t readily allow themselves to be confined. You meet them along the way, where heaven and earth briefly touch. They give people wings. Feel free to take a feather with you. For an angel of a person on your path. Spread the Christmas message; warm and light as a feather.</p><p><strong>Merry Christmas!</strong></p>",
+
   welkom_rouw_title: "Obituary",
   welkom_events_title: "Events",
     
@@ -519,6 +541,13 @@ de: {
   welkom_card_contact:"Adresse, Öffnungszeiten und Kontaktmöglichkeiten.",
   welkom_kijker_title: "Im Blickpunkt",
   welkom_rouw_title: "Todesanzeige",
+
+    welkom_kerststal_title: "Krippe",
+  kerststal_naam: "Les Étoffes de la Nativité (Die Stoffe der Weihnachtsgeburt)",
+  kerststal_sub: "in der Kirche Unserer Lieben Frau vom Guten Beistand",
+  kerststal_meer: "Mehr lesen",
+  kerststal_tekst: "<p>„Weil in der Herberge kein Platz für sie war.“ Dieser Vers aus dem Lukasevangelium ist untrennbar mit Weihnachten verbunden. In Brüssel wurde er umgeschrieben und auf die heutige Zeit übertragen. Auf dem Grand Place war kein Platz mehr für die Krippe der Künstlerin Victoria-Maria Geyer. Ihre gesichtslosen Figuren hatten im vergangenen Jahr für (zu viel) Aufsehen gesorgt. Und doch vermittelten sie eine wichtige Botschaft: Gott offenbart sich in jedem Menschen. In jedem Passanten. In den Zuschauern und Unterstützern. In dir. Aber auch in den zerrissenen Männern und Frauen dieser Stadt und dieser Welt. Die Botschaft des Evangeliums ist umstritten.</p><p>Die Kirche Unserer Lieben Frau vom Guten Beistand liegt am Pilgerweg nach Santiago de Compostela. Die Gastfreundschaft hat hier eine lange Geschichte. Dass „Les Étoffes de la Nativité“ in dieser Kirche Zuflucht gefunden hat, steht ganz im Zeichen dieser Tradition.</p><p>H. Jongerius’ Hymne „Für Menschen, die namenlos, verletzlich und schutzlos durchs Leben gehen…“ wird in dieser Kirche regelmäßig gesungen. Victoria-Maria Geyers Krippenfiguren summen mit. Die Gemeinde Unserer Lieben Frau vom Guten Beistand zeichnet sich durch ihre Solidarität mit den Geringsten unter uns aus. Auch die Gesichtslosen sind von wesentlicher Bedeutung.</p><p>In dieser Krippe werdet ihr keine Engel finden. Engel lassen sich nicht so leicht einsperren. Man begegnet ihnen auf dem Weg, dort, wo Himmel und Erde sich kurz berühren. Sie verleihen uns Flügel. Nehmt ruhig eine Feder mit. Für einen engelhaften Menschen, dem ihr auf eurem Weg begegnen werdet. Verbreitet die Weihnachtsbotschaft; warm und leicht wie eine Feder.</p><p><strong>Frohe Weihnachten!</strong></p>",
+
   welkom_events_title: "Veranstaltungen",
   
   nav_agenda:"Programm",
@@ -673,6 +702,13 @@ it: {
   welkom_card_contact:"Indirizzo, orari di apertura e come contattarci.",
   welkom_kijker_title: "In primo piano",
   welkom_rouw_title: "Necrologio",
+
+    welkom_kerststal_title: "Presepe",
+  kerststal_naam: "Les Étoffes de la Nativité (I tessuti della Natività)",
+  kerststal_sub: "nella chiesa di Nostra Signora del Buon Soccorso",
+  kerststal_meer: "Leggi di più",
+  kerststal_tekst: "<p>«Non c’era posto per loro nell’albergo». Questo versetto del Vangelo di Luca è indissolubilmente legato a Natale. A Bruxelles, questa frase è stata riscritta e attualizzata. Non c’era più spazio sulla Grand Place per il presepe dell’artista Victoria-Maria Geyer. Le sue figure senza volto avevano suscitato (troppa) scalpore l’anno scorso. Eppure trasmettevano un messaggio importante: Dio si rivela in ogni essere umano. In ogni passante. Negli spettatori e nei sostenitori. In te. Ma anche negli uomini e nelle donne laceri di questa città e di questo mondo. Il messaggio evangelico è controverso.</p><p>La Chiesa di Nostra Signora del Buon Soccorso si trova lungo il percorso di pellegrinaggio verso Santiago de Compostela. L’ospitalità qui ha una lunga storia. Il fatto che «Les Étoffes de la Nativité» abbia trovato rifugio in questa chiesa è perfettamente in linea con quella stessa tradizione.</p><p>L’inno di H. Jongerius, «Per le persone che attraversano la vita senza nome, vulnerabili e indifese…», è cantato regolarmente in questa chiesa. Le figure del presepe di Victoria-Maria Geyer canticchiano tutte insieme. La comunità di Nostra Signora del Buon Soccorso è caratterizzata dalla solidarietà verso i più poveri tra noi. Anche quelli che non hanno volto sono molto reali e importanti.</p><p>In questo presepe non troverete angeli. Gli angeli non si lasciano facilmente rinchiudere. Li incontrate lungo il cammino, dove il cielo e la terra si sfiorano brevemente. Ci danno ali. Sentitevi liberi di prendere una piuma con voi. Per una persona angelica che incontrerete sul vostro cammino. Diffondete il messaggio di Natale; caldo e leggero come una piuma.</p><p><strong>Buon Natale!</strong></p>",
+  
   welkom_events_title: "Eventi",
 
   nav_agenda:"Agenda",
@@ -833,6 +869,13 @@ es: {
   welkom_card_contact:"Dirección, horarios y cómo contactarnos.",
   welkom_kijker_title: "Destacado",
   welkom_rouw_title: "Esquela",
+
+   welkom_kerststal_title: "Belén",
+  kerststal_naam: "Les Étoffes de la Nativité (Los tejidos de la Natividad)",
+  kerststal_sub: "en la iglesia de Nuestra Señora del Buen Socorro",
+  kerststal_meer: "Leer más",
+  kerststal_tekst: "<p>«No había sitio para ellos en la posada». Este versículo del Evangelio de Lucas está indisolublemente ligado a la Navidad. En Bruselas, esta frase se ha reescrito y actualizado. Ya no había espacio en la Grand Place para el belén de la artista Victoria-Maria Geyer. Sus figuras sin rostro habían causado (demasiado) revuelo el año pasado. Y, sin embargo, transmitían un mensaje importante: Dios se revela en cada ser humano. En cada transeúnte. En los espectadores y en los simpatizantes. En ti. Pero también en los hombres y mujeres desamparados de esta ciudad y de este mundo. El mensaje evangélico es controvertido.</p><p>La iglesia de Nuestra Señora del Buen Socorro se encuentra en la ruta de peregrinación hacia Santiago de Compostela. La hospitalidad tiene aquí una larga historia. El hecho de que «Les Étoffes de la Nativité» haya encontrado refugio en esta iglesia encaja perfectamente con esa misma tradición.</p><p>El himno de H. Jongerius, «Para las personas que atraviesan la vida sin nombre, vulnerables e indefensas…», se canta habitualmente en esta iglesia. Las figuras del belén de Victoria-Maria Geyer canturrean todas juntas. La comunidad de Nuestra Señora del Buen Socorro se caracteriza por la solidaridad hacia los más pobres entre nosotros. Incluso aquellos que no tienen rostro son muy reales e importantes.</p><p>En este belén no encontraréis ángeles. A los ángeles no se les puede encerrar fácilmente. Los encontraréis a lo largo del camino, donde el cielo y la tierra se rozan brevemente. Nos dan alas. Siéntete libre de llevarte una pluma. Para una persona angelical con la que te cruces en tu camino. Difunde el mensaje de la Navidad; cálido y ligero como una pluma.</p><p><strong>¡Feliz Navidad!</strong></p>",
+
   welkom_events_title: "Eventos",
   
   nav_agenda:"Agenda",
@@ -1147,6 +1190,12 @@ ar: {
   welkom_card_contact:"العنوان وساعات الفتح وكيفية التواصل معنا.",
   welkom_kijker_title: "تحت الأضواء",
   welkom_rouw_title: "نعي",
+
+   welkom_kerststal_title: "مغارة الميلاد",
+  kerststal_naam: "Les Étoffes de la Nativité (أقمشة الميلاد)",
+  kerststal_sub: "في كنيسة سيدة المعونة الإلهية",
+  kerststal_meer: "اقرأ المزيد",
+  kerststal_tekst: "<p>«لم يكن لهم موضع في المنزل»؛ لا يمكن فصل هذه الآية من إنجيل لوقا عن عيد الميلاد. في بروكسل، أُعيدت صياغة هذه العبارة وتكييفها مع العصر الحالي. فلم يعد هناك مكان في ساحة Grand-Place (غراند بلاس) لمغارة الميلاد التي صممتها الفنانة Victoria-Maria Geyer (فيكتوريا-ماريا جاير). فقد أثارت شخصياتها التي لا وجوه لها ضجة كبيرة. ومع ذلك، فقد نقلت رسالة مهمة: إن الله يتجلى في كل إنسان. في كل عابر سبيل. في المتفرجين والمؤيدين. فيك أنت. ولكن أيضًا في الرجال والنساء المنبوذين في هذه المدينة وفي هذا العالم. رسالة الإنجيل مثيرة للجدل.</p><p>تقع كنيسة Notre-Dame-du-Bon-Secours (سيدة المعونة الإلهية) على طريق الحج إلى Santiago de Compostela (سانتياغو دي كومبوستيلا). وللضيافة تاريخ طويل هنا. واستضافة «Les Étoffes de la Nativité» في هذه الكنيسة تتماشى تمامًا مع تلك التقاليد نفسها.</p><p>تُغنّى ترنيمة H. Jongerius (هـ. يونجيريوس)، «للأشخاص الذين يمرون في الحياة مجهولي الهوية، ضعفاء وعزل...»، بانتظام في هذه الكنيسة. وتُدندن شخصيات مغارة الميلاد التي صممتها Victoria-Maria Geyer معها. تتميز جماعة كنيسة سيدة المعونة الإلهية بالتضامن مع المهمّشين والأضعف. كما أن المجهولين لهم مكانة أساسية.</p><p>لن تجد أي ملائكة في هذه المغارة. بل تلتقي بهم على طول الطريق، حيث يتلامس السماء والأرض للحظة. إنهم يمنحون الناس أجنحة. لا تتردد في أخذ ريشة معك. من أجل شخص ملائكي تقابله في طريقك. انشر رسالة عيد الميلاد؛ دافئة وخفيفة كالريشة.</p><p><strong>عيد ميلاد مجيد!</strong></p>",
   welkom_events_title: "الفعاليات",
   
   nav_agenda:"جدول الأنشطة",
