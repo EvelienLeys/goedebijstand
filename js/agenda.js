@@ -125,7 +125,7 @@ function genTaize() {
 function genNight() {
   const res=[], now=new Date(); now.setHours(0,0,0,0);
   const end=new Date(now); end.setDate(now.getDate()+42);
-  const uitsluitingen = ['2026-06-26', '2026-06-19'];
+  const uitsluitingen = ['2026-06-26', '2026-06-19', '2026-12-25'];
   for (let d=new Date(now);d<=end;d.setDate(d.getDate()+1)) {
     if (d.getDay()===5 && ((d.getMonth()>=4 && d.getMonth()<=8) || d.getMonth()===11) && !uitsluitingen.includes(dkey(d)))
       res.push({datum:dkey(d),tijd:'18:00',type:'nacht',tk:'ev_night'});
