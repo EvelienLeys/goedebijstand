@@ -132,7 +132,7 @@ function showGdpr() {
 
 /* ─── TABS (samenwerking) ─── */
 function toggleTab(id) {
-  ['kerkfabriek', 'parochieploeg', 'bijstandnight'].forEach(name => {
+  ['kerkfabriek', 'parochieploeg', 'bijstandnight', 'rouwberichten'].forEach(name => {
     const tab = document.getElementById('tab-' + name);
     const btn = document.getElementById('btn-' + name);
     if (!tab) return;
