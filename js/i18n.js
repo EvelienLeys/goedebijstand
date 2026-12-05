@@ -81,7 +81,7 @@ nl: {
   ev_huwelijk_leys_carlier: "Huwelijk Evelien Leys en Bram Carlier",
   ev_olvhemelvaart:"Onze-Lieve-Vrouw Hemelvaart",
   ev_artea: 'Concert <a href="#" onclick="openArtea();return false;" style="cursor:zoom-in;">Artea – Indigo</a> · <a href="https://www.ticketkantoor.nl/shop/IndigoArt" target="_blank" style="font-size:0.78rem;">Tickets →</a>',
-  ev_evensong: '<a href="https://www.paulusgemeenschappen.be/nl/activiteiten-vorming/evensong-gedachtenis-gino-mattheeuws" target="_blank">Evensong – gedachtenis Gino Mattheeuws</a>',
+  ev_evensong: 'Evensong',
   ev_koesterkoffie: '<a href="https://www.paulusgemeenschappen.be/nl/activiteiten-vorming/troost-bij-de-thee-koester-bij-de-koffie" target="_blank">Koesterkoffie</a> – Pastorie Goede Bijstand (–16:30u)',
   ev_allerheiligen: "Allerheiligenviering",
   ev_uitvaart_vanhemelryck: "Uitvaartmis Christiaan Vanhemelryck<br><a href='Rouwbericht_Vanhemelryck.png' target='_blank' rel='noopener'>Bekijk het rouwbericht</a>",  ev_15nov: "Geen viering (wegens tv-mis in Evere: iedereen welkom - <a href='https://www.paulusgemeenschappen.be/nl/activiteiten-vorming/tv-mis-sint-jozef-evere' target='_blank' rel='noopener'>meer info</a>)",
