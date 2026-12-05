@@ -90,6 +90,7 @@ const FIXED = [
   { datum:'2026-11-12', tijd:'10:30', type:'viering', tk:'ev_uitvaart_vanhemelryck' },
   { datum:'2026-11-15', tijd:'10:00', type:'cleanup', tk:'ev_15nov' },
   { datum:'2026-12-19', tijd:'18:00', type:'nacht', tk:'ev_night' },
+  { datum:'2026-12-24', tijd:'ag_kerstavond', type:'viering', tk:'ev_evensong' },
 ];
 
 const ZONDAG_UITZONDERINGEN = {
@@ -233,7 +234,7 @@ function agendaHTML() {
       </div>
       <div class="events-cell">
         ${evs.map(ev => `<div class="ev-row">
-          <span class="ev-time">${ev.tijd === '00:00' ? t('ag_hele_dag') : ev.tijd}</span>
+          <span class="ev-time">${ev.tijd === '00:00' ? t('ag_hele_dag') : ev.tijd.startsWith('ag_') ? t(ev.tijd) : ev.tijd}</span>
           <span class="ev-dot">${
             ev.datum === '2026-06-14' ? '<span style="color:var(--gold-lt);font-size:1rem;">!</span>' :
             ev.type === 'filmopname' ? '🎬' :
