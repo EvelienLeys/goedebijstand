@@ -89,6 +89,7 @@ const FIXED = [
   { datum:'2026-11-01', tijd:'11:00', type:'viering', tk:'ev_allerheiligen' },
   { datum:'2026-11-12', tijd:'10:30', type:'viering', tk:'ev_uitvaart_vanhemelryck' },
   { datum:'2026-11-15', tijd:'10:00', type:'cleanup', tk:'ev_15nov' },
+  { datum:'2026-12-19', tijd:'18:00', type:'nacht', tk:'ev_night' },
 ];
 
 const ZONDAG_UITZONDERINGEN = {
