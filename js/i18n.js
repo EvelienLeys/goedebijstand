@@ -60,7 +60,7 @@ nl: {
   ev_voorganger:"Voorganger",  
   ev_muzikanten: 'Muzikanten',
   ev_taize:"Gebed in de geest van Taizé",
-  ev_night:"Bijstand by Night (–20 u)",
+  ev_night:"Bijstand by Night Advent (–20 u)",
   ev_lgbtq: 'Oecumenische viering van de LGBTQ+-gemeenschap',
   ev_palm:"Palmzondag – Viering",
   ev_holy_thu:"Witte Donderdag – Sedermaaltijd",
