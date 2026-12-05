@@ -178,7 +178,7 @@ samenwerking: ()=>`
       ${t('p_parochieploeg_desc')}
     </div>
     <div id="tab-bijstandnight" style="display:none;margin-top:0.8rem;padding:0.9rem 1.1rem;background:var(--parchment);border-radius:var(--r);border:1px solid var(--border);font-size:0.9rem;color:var(--stone);">
-      Elke vrijdagavond van mei t.e.m. augustus, en in december, tussen 18 en 22 uur, staat de kerk voor iedereen open.
+      Elke vrijdagavond van mei t.e.m. augustus tussen 18 en 22 uur, en in december tussen 18 en 20 uur, staat de kerk voor iedereen open.
     </div>
            <div id="tab-rouwberichten" style="display:none;margin-top:0.8rem;padding:0.9rem 1.1rem;background:var(--parchment);border-radius:var(--r);border:1px solid var(--border);font-size:0.9rem;color:var(--stone);">
       <details>
