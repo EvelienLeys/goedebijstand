@@ -92,6 +92,7 @@ const FIXED = [
   { datum:'2026-12-19', tijd:'18:00', type:'nacht', tk:'ev_night' },
   { datum:'2026-12-24', tijd:'ag_kerstavond', type:'viering', tk:'ev_evensong' },
   { datum:'2026-12-25', tijd:'11:00', type:'viering', tk:'ev_kerstmis' },
+  { datum:'2027-05-16', tijd:'11:00', type:'viering', tk:'ev_vormsel_communie' },
 ];
 
 const ZONDAG_UITZONDERINGEN = {
