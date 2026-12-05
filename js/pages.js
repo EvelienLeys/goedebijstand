@@ -190,6 +190,7 @@ samenwerking: ()=>`
         </div>
       </details>
     </div>
+    </div>
   
   <div class="partner">
   <a href="https://www.paulusgemeenschappen.be/nl" target="_blank" rel="noopener">
