@@ -183,7 +183,7 @@ function buildAgenda() {
           datum: sk,
           tijd: '11:00',
           type: 'viering',
-          tekst: t(tkSun)  + (zondagNr3 ? ' ' : ''),
+          tekst: t(tkSun)  + (zondagNr3 ? '👪' : ''),
           voorganger: vg.naam,
           extra: vg.rol,
           rol: vg.rol
