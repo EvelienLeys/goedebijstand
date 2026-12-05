@@ -62,6 +62,7 @@ nl: {
   ev_taize:"Gebed in de geest van Taizé",
   ev_night:"Bijstand by Night Advent (–20 u)",
   ev_lgbtq: 'Oecumenische viering van de LGBTQ+-gemeenschap',
+  ev_kerstmis: 'Kerstmis',
   ev_palm:"Palmzondag – Viering",
   ev_holy_thu:"Witte Donderdag – Sedermaaltijd",
   ev_good_fri:"Goede Vrijdag – Kruishulde",
