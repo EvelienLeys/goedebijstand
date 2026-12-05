@@ -182,7 +182,7 @@ samenwerking: ()=>`
     </div>
            <div id="tab-rouwberichten" style="display:none;margin-top:0.8rem;padding:0.9rem 1.1rem;background:var(--parchment);border-radius:var(--r);border:1px solid var(--border);font-size:0.9rem;color:var(--stone);">
       <details>
-        <summary style="cursor:pointer;font-weight:600;color:var(--gold-dk);">Christiaan Vanhemelryck</summary>
+      <summary style="cursor:pointer;font-weight:600;color:var(--gold-dk);list-style:none;">✝ Christiaan Vanhemelryck</summary>
         <div style="background:#fff;border-radius:var(--r);box-shadow:var(--shadow);padding:1.2rem;text-align:center;max-width:520px;margin-top:0.8rem;">
           <a href="Rouwbericht_Vanhemelryck.png" target="_blank" rel="noopener">
             <img src="Rouwbericht_Vanhemelryck.png" alt="Rouwbericht Christiaan Vanhemelryck" style="width:100%;height:auto;border-radius:6px;">
